@@ -1,2 +1,6 @@
 ipykernel
-chabdan-aiops
+chandan-aiops
+numpy
+pandas
+matplotlib
+seaborn
